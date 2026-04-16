@@ -27,7 +27,7 @@ Reporting: Integration with government portals and automated report generation.
 
 🔧 Installation
 Clone the repository:
-git clone https://github.com/your-username/cyber-guard.git
+git clone https://github.com/bkshukla91/cyber-guard.git
 
 Install the required dependencies:
 pip install -r requirements.txt
@@ -35,12 +35,6 @@ pip install -r requirements.txt
 Run the application:
 python app.py
 
-👥 Contributors
-Balkrishna Shukla: Frontend Development & UI Design
-Durgjeet Kataria: Real-Time Detection & Whisper Integration
-Ankur Tetarwal: Awareness Module (Stories, Videos, Quizzes)
-Ashvini Sharma: Debugging, Research & Deployment
-Karan Jangir: Reporting Module & Documentation
 
 📝 License
 This project was developed for academic purposes. Please see the LICENSE file for more details.
